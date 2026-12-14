@@ -1,0 +1,114 @@
+.skipLink {
+  position: absolute;
+  left: var(--space-4);
+  top: -60px;
+  z-index: 100;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-ink);
+  color: #fff;
+  border-radius: var(--radius-sm);
+}
+
+.skipLink:focus {
+  top: var(--space-3);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 72px;
+  background: rgb(255 255 255 / 92%);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-brand-700);
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: var(--space-1);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  text-decoration: none;
+}
+
+.navLink:hover {
+  color: var(--color-ink);
+  background: var(--color-canvas);
+}
+
+.active {
+  color: var(--color-brand-700);
+  background: var(--color-brand-50);
+}
+
+.count {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: var(--radius-pill);
+  background: var(--color-accent-500);
+  color: var(--color-ink);
+  font-size: var(--text-xs);
+}
+
+.main {
+  min-height: calc(100vh - 72px - 64px);
+  padding-bottom: var(--space-7);
+}
+
+.footer {
+  padding: var(--space-5) 0;
+  font-size: var(--text-sm);
+  color: var(--color-ink-subtle);
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 560px) {
+  .brand {
+    font-size: var(--text-lg);
+  }
+
+  .brandName {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .navLink {
+    padding-inline: var(--space-2);
+  }
+}

@@ -1,0 +1,47 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+@media (max-width: 560px) {
+  .pages {
+    order: -1;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+.pages {
+  display: flex;
+  gap: var(--space-1);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.page {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.page:hover {
+  background: var(--color-brand-50);
+}
+
+.current {
+  background: var(--color-brand-700);
+  color: #fff;
+}
+
+.current:hover {
+  background: var(--color-brand-700);
+}
